@@ -6,7 +6,6 @@ import FeaturesImageBento from '@/components/sections/features/FeaturesImageBent
 import HeroBillboard from '@/components/sections/hero/HeroBillboard';
 import MetricsSimpleCards from '@/components/sections/metrics/MetricsSimpleCards';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
-import { Clock, Star, User, Zap } from "lucide-react";
 
 export default function HomePage() {
   return (

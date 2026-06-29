@@ -25,7 +25,7 @@ export default function HomePage() {
         text: "Mehr erfahren",
         href: "#about",
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/woman-engaging-with-intelligent-ai-chatbot-complete-work-related-tasks_482257-120931.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/woman-engaging-with-intelligent-ai-chatbot-complete-work-related-tasks_482257-120931.jpg?_wi=1"
     />
     </SectionErrorBoundary>
   </div>
@@ -70,7 +70,7 @@ export default function HomePage() {
           bentoComponent: "media-stack",
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/woman-engaging-with-intelligent-ai-chatbot-complete-work-related-tasks_482257-120931.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/woman-engaging-with-intelligent-ai-chatbot-complete-work-related-tasks_482257-120931.jpg?_wi=2",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg",
@@ -79,7 +79,7 @@ export default function HomePage() {
               imageSrc: "http://img.b2bpic.net/free-photo/cyberpunk-illustration-with-neon-colors-futuristic-technology_23-2151672069.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-look-schematics-planning-facility-upgrades-using-laptop_482257-126506.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-look-schematics-planning-facility-upgrades-using-laptop_482257-126506.jpg?_wi=1",
           imageAlt: "crm software connection lines",
         },
         {
@@ -95,7 +95,7 @@ export default function HomePage() {
             },
           ],
           placeholder: "...",
-          imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg?_wi=1",
           imageAlt: "crm software connection lines",
         },
       ]}
@@ -113,7 +113,7 @@ export default function HomePage() {
         {
           title: "1. Analyse",
           description: "Wir analysieren Ihre Prozesse und Potenziale.",
-          imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/artificial-intelligence-icons-set_1284-12193.jpg?_wi=2",
         },
         {
           title: "2. Implementierung",
@@ -123,7 +123,7 @@ export default function HomePage() {
         {
           title: "3. Skalierung",
           description: "Ihr Agent geht live und wird optimiert.",
-          imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-look-schematics-planning-facility-upgrades-using-laptop_482257-126506.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/factory-managers-look-schematics-planning-facility-upgrades-using-laptop_482257-126506.jpg?_wi=2",
         },
         {
           title: "Support",

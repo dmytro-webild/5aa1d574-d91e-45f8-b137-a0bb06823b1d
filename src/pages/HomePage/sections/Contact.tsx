@@ -48,7 +48,7 @@ const ContactInline = () => {
                 className="text-4xl md:text-5xl font-bold text-foreground mb-6" 
               />
               <p className="text-lg text-accent max-w-xl">
-                Hinterlassen Sie uns eine Nachricht und wir melden uns in Kürze bei Ihnen. Unser Kontaktformular ist bereit für die Anbindung an Ihr CRM.
+                Hinterlassen Sie uns eine Nachricht und wir melden uns in Kürze bei Ihnen. Unser Kontaktformular ist bereit für die Anbindung an Ihr CRM
               </p>
             </div>
           </ScrollReveal>

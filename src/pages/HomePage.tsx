@@ -18,7 +18,7 @@ export default function HomePage() {
             description="Novastream.ai entwickelt maßgeschneiderte KI-Agenten, die Ihren Vertrieb und Kundenservice vollautomatisch auf ein neues Level heben. Qualifizieren Sie Leads rund um die Uhr und entlasten Sie Ihr Team."
             primaryButton={{ text: "Kostenloses Erstgespräch buchen", href: "#contact" }}
             secondaryButton={{ text: "Mehr erfahren", href: "#about" }}
-            imageSrc="http://img.b2bpic.net/free-photo/woman-engaging-with-intelligent-ai-chatbot-complete-work-related-tasks_482257-120931.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/woman-engaging-with-intelligent-ai-chatbot-complete-work-related-tasks_482257-120931.jpg?_wi=1"
           />
         </SectionErrorBoundary>
       </div>
@@ -44,7 +44,7 @@ export default function HomePage() {
               },
               {
                 title: "Nahtlose CRM-Integration",                description: "Synchronisierung Ihrer Daten mit HubSpot, Salesforce oder Pipedrive ohne manuellen Aufwand.",                bentoComponent: "media-stack",                mediaItems: [
-                  { imageSrc: "http://img.b2bpic.net/free-photo/woman-engaging-with-intelligent-ai-chatbot-complete-work-related-tasks_482257-120931.jpg" },
+                  { imageSrc: "http://img.b2bpic.net/free-photo/woman-engaging-with-intelligent-ai-chatbot-complete-work-related-tasks_482257-120931.jpg?_wi=2" },
                   { imageSrc: "http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg" },
                   { imageSrc: "http://img.b2bpic.net/free-photo/cyberpunk-illustration-with-neon-colors-futuristic-technology_23-2151672069.jpg" },
                 ],
